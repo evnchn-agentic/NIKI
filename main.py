@@ -605,7 +605,7 @@ def handle_turn_ui(mode, my_shared_state, photo_list):
 
 @ui.page("/")
 @ui.page("/{mode}")
-async def main_page(mode: str):
+async def main_page(mode: str = "niki"):
     """
     Main page handler for all UI modes.
 
