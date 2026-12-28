@@ -19,6 +19,7 @@ and set pending tool states, allowing the UI to respond appropriately.
 import json
 from typing import Any
 
+from dotenv import load_dotenv
 from openai import AsyncAzureOpenAI
 
 from shared_state import SharedState
@@ -52,7 +53,8 @@ Keep AI responses short and tool-focused. Use tools to block for inputs—do not
 
 Tool calls may be interrupted due to user's ad-hoc inputs. If interrupted, respond to the user's input using text_to_speech_with_emotions once, then resume the original workflow by re-calling the interrupted tool or proceeding to the next step as appropriate."""
 
-# Azure OpenAI client for GPT-4o-mini
+# Azure OpenAI client for GPT-4o-mini, configured by the AZURE_OPENAI_* and OPENAI_API_VERSION variables
+load_dotenv()
 client = AsyncAzureOpenAI(azure_deployment="gpt-4o-mini")
 
 # Available emotions for text-to-speech

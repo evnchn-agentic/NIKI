@@ -54,7 +54,10 @@ The application follows a strict conversational flow driven by AI tool calls:
 
 3. Set environment variables (create a `.env` file):
    ```
-   NIKI_API_KEY=your_azure_openai_api_key
+   AZURE_OPENAI_API_KEY=your_azure_openai_api_key
+   AZURE_OPENAI_ENDPOINT=https://your-resource.openai.azure.com
+   OPENAI_API_VERSION=2024-10-21
+   NIKI_API_KEY=any_secret_for_api_cookie_login
    NIKI_USER_PASSWORD=your_user_password
    STORAGE_SECRET=your_storage_secret
    ```
@@ -86,7 +89,10 @@ Access the application at `http://localhost:11011`
 pip install -r requirements.txt
 
 # Set environment variables (.env file)
-NIKI_API_KEY=your_api_key
+AZURE_OPENAI_API_KEY=your_azure_openai_api_key
+AZURE_OPENAI_ENDPOINT=https://your-resource.openai.azure.com
+OPENAI_API_VERSION=2024-10-21
+NIKI_API_KEY=any_secret_for_api_cookie_login
 NIKI_USER_PASSWORD=your_password
 STORAGE_SECRET=your_secret
 
